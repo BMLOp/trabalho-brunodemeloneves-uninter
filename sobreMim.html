@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre mim - Bruno Melo</title>
+    <style>
+     body{
+        margin: 0;
+        padding-top: 70px;
+        font-family: Arial, Helvetica, sans-serif;
+        scroll-behavior: smooth;
+     }
+
+    .barraNav{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 60px;
+        background-color: rgb(28, 29, 31);
+        padding: 0 30px;
+        display: flex;
+        gap: 100px;
+        align-items: center;
+        justify-content: flex-start;
+        z-index: 1000;
+
+
+
+     }
+
+    .barraNav a {
+        color: aliceblue;
+        margin: 0 5px;
+        text-decoration: none;
+        padding: 8px 12px;
+        font-size: 20px;
+        font-weight: bold;
+        transition: color 0.3s;
+        
+
+     }
+
+    .barraNav a:hover {
+        color: #a43232
+     }
+     
+     /*--Definindo as propriedades da imagem de fundo da página sobre mim*/
+
+    .fundoSobre{
+        background-image: url('fotoPerfil.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        position: absolute;
+        top: 60px;
+        left: 0px;
+        right: 0;
+        bottom:0;
+        z-index: 1;
+       
+        
+     }
+
+     .overlay {
+        position: absolute;
+        top: 0px;
+        left: 0;
+        right: 0;
+        bottom:0;
+        background-color: rgba(0, 0, 0, 0.9);
+        z-index: 2;
+    }
+    
+
+    .conteudoTit {
+        position: relative;
+        z-index: 4;
+        color: white;
+        padding-top: 100px;
+        font-size: 22px;
+        margin: 20px;
+    }
+
+    .conteudoPara {
+        position: relative;
+        z-index: 3;
+        color:white;
+        font-size: 30px;
+        text-indent: 40px;
+        margin: 15px;
+
+    }
+    
+
+    
+
+    </style>
+</head>
+<body>
+
+    <!--navegação de barra fixa em todas as abas-->
+    <div class = "barraNav">
+    <a href = "codigoHtmlPrincipal.html">Home</a>
+    <a href = "sobreMim.html">Sobre mim</a>
+    <a href = "formacaoAcademica.html">Formação Acadêmica</a>
+    <a href = "meuPortifolio.html">Meu Portifólio</a>
+    <a href = "contato.html">Entre em Contato</a>
+    </div>
+    
+    <div class="fundoSobre">
+       <div class="overlay"></div>
+       <div class="conteudoTit">
+        <h1>Um pouco Sobre mim</h1>
+        <div class="conteudoPara">
+            <p>Meu nome é Bruno de Melo Neves,tenho 21 anos e venho me dedicando ao estudo de programação há cerca de 11 meses. Embora tenha mergulhado de cabeça nessa área, nunca tive um pingo de arrependimento, pelo contrário:encontrei a minha paixão.</p>
+            <p>Por um tempo,me questionei sobre o caminho ideal para minha vida profissional, mas com esforço e dedicação, tenho conseguido transformar minhas ideias em conquistas reais. Atualmente, moro em Valinhos-SP com a minha família, e estou em busca da minhas primeira oportunidade como desenvolvedor, seja como estagiário, aprendiz ou mesmo contratado.</p>
+            <p>Tenho muita curiosidade sobre como é o dia a dia na área, como será meu crescimento e quais serão minhas conquistas. E embora o entusiasmo me acomplanhe a cada linha de código que escrevo, admito que a ansiedade também faz parte da jornada, afinal, conquistas futuras me motivam tanto quanto o que já alcancei até agora.</p>
+            <p>Atualmente, sou apaixonado por andar de skate, a sensação de liberdade e o ritmo me inspiram de forma única. Também curto muito jogar videogame, não apenas pela diversão, mas porque me desafia a pensar rápido e colaborar em equipe.</p>
+            <p>Além disso, valorizo cada momento que passo com pessoas importantes na minha vida, seja com amigos, minha família ou minha namorada. Essas conexões me ajudam a recarregar as energias, me mantêm centrado e me lembram do que realmente importa</p>
+            <p>E é por isso que estou aqui, adoraria que você tenha se interessado e conhecido um pouco mais sobre mim. Espero que esse breve olhar sobre minhas paixões tenha deixado uma boa impressão!</p>
+            <p>agradeço pelo tempo em parar para ler!</p>
+
+        </div>
+
+</body>
+</html>
